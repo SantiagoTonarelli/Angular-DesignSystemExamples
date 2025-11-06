@@ -1,0 +1,66 @@
+/* You can add global styles to this file, and also import other style files */
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+
+/* Oscurecer los hints de Material Form Fields */
+.mat-mdc-form-field-hint {
+  color: #2d3748 !important;
+  font-weight: 500 !important;
+}
+
+/* Oscurecer placeholders */
+.mat-mdc-input-element::placeholder {
+  color: #2d3748 !important;
+  opacity: 1 !important;
+}
+
+.mat-mdc-input-element::-webkit-input-placeholder {
+  color: #2d3748 !important;
+  opacity: 1 !important;
+}
+
+.mat-mdc-input-element::-moz-placeholder {
+  color: #2d3748 !important;
+  opacity: 1 !important;
+}
+
+.mat-mdc-input-element:-ms-input-placeholder {
+  color: #2d3748 !important;
+  opacity: 1 !important;
+}
+
+.mat-mdc-input-element::-ms-input-placeholder {
+  color: #2d3748 !important;
+  opacity: 1 !important;
+}
+
+/* Oscurecer labels */
+.mat-mdc-form-field-label {
+  color: #4a5568 !important;
+}
+
+/* Oscurecer texto de inputs */
+.mat-mdc-input-element {
+  color: #1a202c !important;
+}
+
+/* Oscurecer texto de checkboxes */
+.mat-mdc-checkbox label {
+  color: #2d3748 !important;
+}
+
+/* Oscurecer texto de radio buttons */
+.mat-mdc-radio-button label {
+  color: #2d3748 !important;
+}
+
+/* Oscurecer texto de slide toggle */
+.mat-mdc-slide-toggle label {
+  color: #2d3748 !important;
+}
+
+/* Mejorar contraste en mat-list-item hover */
+.mat-mdc-list-item:hover {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+}

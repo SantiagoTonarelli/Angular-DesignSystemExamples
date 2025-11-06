@@ -1,0 +1,157 @@
+<div style="background: linear-gradient(135deg, #fff0e6 0%, #ffe6f5 100%); border-radius: 16px; box-shadow: 0 8px 16px rgba(237, 137, 54, 0.3); padding: 40px; margin-bottom: 30px; border: 2px solid #ed8936;">
+  <h2 style="color: #9c4221; margin-bottom: 8px; display: flex; align-items: center; gap: 12px;">
+    <span style="font-size: 2rem;">💬</span>
+    Material Dialogs & More Demo
+  </h2>
+  <p style="color: #744210; margin-bottom: 32px; font-weight: 500;">Notificaciones, progress bars, badges y chips interactivos</p>
+
+  <!-- Snackbar -->
+  <section style="margin-bottom: 40px;">
+    <h4 style="color: #2d3748; background: linear-gradient(90deg, #667eea 0%, transparent 100%); padding: 12px; border-radius: 8px; margin-bottom: 20px; font-weight: 600;">Snackbar (Notificaciones)</h4>
+    <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px;">
+      <button mat-raised-button color="primary" (click)="openSnackBar('✅ Mensaje enviado exitosamente!', 'OK')">
+        <mat-icon>send</mat-icon>
+        Mostrar Snackbar
+      </button>
+      <button mat-raised-button style="background: #48bb78; color: white;" (click)="openSnackBar('🛒 Artículo agregado al carrito', 'Deshacer')">
+        <mat-icon>shopping_cart</mat-icon>
+        Con Acción
+      </button>
+      <button mat-raised-button color="accent" (click)="openSnackBar('📤 Archivo subido correctamente', 'Ver')">
+        <mat-icon>cloud_upload</mat-icon>
+        Mensaje de Éxito
+      </button>
+    </div>
+  </section>
+
+  <!-- Progress Spinner -->
+  <section style="margin-bottom: 40px;">
+    <h4 style="color: #2d3748; background: linear-gradient(90deg, #48bb78 0%, transparent 100%); padding: 12px; border-radius: 8px; margin-bottom: 20px; font-weight: 600;">Progress Spinner (Carga)</h4>
+    <div style="display: flex; flex-wrap: wrap; gap: 30px; align-items: center; margin-top: 16px; padding: 20px; background: linear-gradient(135deg, #e6fff9 0%, #e6f7ff 100%); border-radius: 8px; border: 2px solid #48bb78;">
+      <div style="text-align: center;">
+        <mat-spinner></mat-spinner>
+        <p style="margin-top: 8px; color: #2d3748; font-size: 0.85rem; font-weight: 500;">Default</p>
+      </div>
+      <div style="text-align: center;">
+        <mat-spinner color="accent"></mat-spinner>
+        <p style="margin-top: 8px; color: #2d3748; font-size: 0.85rem; font-weight: 500;">Accent</p>
+      </div>
+      <div style="text-align: center;">
+        <mat-spinner color="warn"></mat-spinner>
+        <p style="margin-top: 8px; color: #2d3748; font-size: 0.85rem; font-weight: 500;">Warn</p>
+      </div>
+      <div style="text-align: center;">
+        <mat-spinner diameter="40"></mat-spinner>
+        <p style="margin-top: 8px; color: #2d3748; font-size: 0.85rem; font-weight: 500;">Pequeño</p>
+      </div>
+      <div style="text-align: center;">
+        <mat-spinner mode="determinate" [value]="75" color="primary"></mat-spinner>
+        <p style="margin-top: 8px; color: #2d3748; font-size: 0.85rem; font-weight: 500;">75%</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Progress Bar -->
+  <section style="margin-bottom: 40px;">
+    <h4 style="color: #2d3748; background: linear-gradient(90deg, #ed8936 0%, transparent 100%); padding: 12px; border-radius: 8px; margin-bottom: 20px; font-weight: 600;">Progress Bar (Barra de Progreso)</h4>
+    <div style="display: flex; flex-direction: column; gap: 24px; margin-top: 16px; max-width: 600px;">
+      <div style="background: linear-gradient(135deg, #ffe6f0 0%, #fff5e6 100%); padding: 16px; border-radius: 8px; border: 2px solid #ed8936;">
+        <p style="margin-bottom: 8px; color: #2d3748; font-weight: 600;">📡 Cargando (Indeterminado)</p>
+        <mat-progress-bar mode="indeterminate" color="primary"></mat-progress-bar>
+      </div>
+      <div style="background: linear-gradient(135deg, #e6f7ff 0%, #e6fff9 100%); padding: 16px; border-radius: 8px; border: 2px solid #4299e1;">
+        <p style="margin-bottom: 8px; color: #2d3748; font-weight: 600;">📊 Descarga (40%)</p>
+        <mat-progress-bar mode="determinate" [value]="40" color="primary"></mat-progress-bar>
+      </div>
+      <div style="background: linear-gradient(135deg, #fff5e6 0%, #fffacd 100%); padding: 16px; border-radius: 8px; border: 2px solid #ecc94b;">
+        <p style="margin-bottom: 8px; color: #2d3748; font-weight: 600;">⚡ Buffer (60%/80%)</p>
+        <mat-progress-bar mode="buffer" [value]="60" [bufferValue]="80" color="accent"></mat-progress-bar>
+      </div>
+      <div style="background: linear-gradient(135deg, #e6fff9 0%, #d9f7e8 100%); padding: 16px; border-radius: 8px; border: 2px solid #48bb78;">
+        <p style="margin-bottom: 8px; color: #2d3748; font-weight: 600;">🎯 Completado (90%)</p>
+        <mat-progress-bar mode="determinate" [value]="90" style="height: 10px;" color="accent"></mat-progress-bar>
+      </div>
+    </div>
+  </section>
+
+  <!-- Badges -->
+  <section style="margin-bottom: 40px;">
+    <h4 style="color: #2d3748; background: linear-gradient(90deg, #9f7aea 0%, transparent 100%); padding: 12px; border-radius: 8px; margin-bottom: 20px; font-weight: 600;">Badges (Insignias)</h4>
+    <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center; margin-top: 16px; padding: 20px; background: linear-gradient(135deg, #f3e6ff 0%, #ffe6f5 100%); border-radius: 8px; border: 2px solid #9f7aea;">
+      <button mat-icon-button matBadge="8" matBadgeColor="warn" style="background: rgba(255,255,255,0.8);">
+        <mat-icon color="primary">notifications</mat-icon>
+      </button>
+      <button mat-icon-button matBadge="15" matBadgeColor="accent" style="background: rgba(255,255,255,0.8);">
+        <mat-icon color="primary">email</mat-icon>
+      </button>
+      <button mat-icon-button matBadge="!" matBadgeColor="warn" matBadgeSize="small" style="background: rgba(255,255,255,0.8);">
+        <mat-icon color="primary">home</mat-icon>
+      </button>
+      <button mat-raised-button matBadge="4" matBadgePosition="before" matBadgeColor="primary" color="primary">
+        <mat-icon>message</mat-icon>
+        Mensajes
+      </button>
+      <button mat-raised-button matBadge="99+" matBadgeColor="warn" color="accent">
+        <mat-icon>shopping_cart</mat-icon>
+        Carrito
+      </button>
+      <span matBadge="Nuevo!" matBadgeColor="accent" style="padding: 8px 16px; background: rgba(255,255,255,0.8); border-radius: 4px; font-weight: 500; border: 2px solid #ed64a6;">Badge en texto</span>
+    </div>
+  </section>
+
+  <!-- Chips -->
+  <section style="margin-bottom: 20px;">
+    <h4 style="color: #2d3748; background: linear-gradient(90deg, #38b2ac 0%, transparent 100%); padding: 12px; border-radius: 8px; margin-bottom: 20px; font-weight: 600;">Chips (Etiquetas)</h4>
+    <div style="display: flex; flex-direction: column; gap: 24px; margin-top: 16px;">
+      <div>
+        <p style="color: #2d3748; margin-bottom: 12px; font-size: 0.95rem; font-weight: 600;">Chips básicos:</p>
+        <mat-chip-set>
+          <mat-chip>JavaScript</mat-chip>
+          <mat-chip>TypeScript</mat-chip>
+          <mat-chip>Angular</mat-chip>
+          <mat-chip>Material UI</mat-chip>
+        </mat-chip-set>
+      </div>
+
+      <div>
+        <p style="color: #2d3748; margin-bottom: 12px; font-size: 0.95rem; font-weight: 600;">Chips con colores:</p>
+        <mat-chip-set>
+          <mat-chip color="primary" highlighted>
+            <mat-icon>code</mat-icon>
+            Primary
+          </mat-chip>
+          <mat-chip color="accent" highlighted>
+            <mat-icon>palette</mat-icon>
+            Accent
+          </mat-chip>
+          <mat-chip color="warn" highlighted>
+            <mat-icon>warning</mat-icon>
+            Warn
+          </mat-chip>
+        </mat-chip-set>
+      </div>
+
+      <div>
+        <p style="color: #2d3748; margin-bottom: 12px; font-size: 0.95rem; font-weight: 600;">Chips con iconos:</p>
+        <mat-chip-set>
+          <mat-chip>
+            <mat-icon>face</mat-icon>
+            Usuario
+          </mat-chip>
+          <mat-chip color="accent" highlighted>
+            <mat-icon>star</mat-icon>
+            Favorito
+          </mat-chip>
+          <mat-chip color="primary" highlighted>
+            <mat-icon>location_on</mat-icon>
+            Ubicación
+          </mat-chip>
+          <mat-chip>
+            <mat-icon>schedule</mat-icon>
+            Reciente
+          </mat-chip>
+        </mat-chip-set>
+      </div>
+    </div>
+  </section>
+</div>

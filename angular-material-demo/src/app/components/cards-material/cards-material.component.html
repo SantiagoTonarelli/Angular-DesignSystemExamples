@@ -1,0 +1,95 @@
+<div style="background: linear-gradient(135deg, #ffe6f0 0%, #e6e6ff 100%); border-radius: 16px; box-shadow: 0 8px 16px rgba(237, 100, 166, 0.3); padding: 40px; margin-bottom: 30px; border: 2px solid #ed64a6;">
+  <h2 style="color: #9b2c6b; margin-bottom: 8px; display: flex; align-items: center; gap: 12px;">
+    <span style="font-size: 2rem;">🎴</span>
+    Material Cards Demo
+  </h2>
+  <p style="color: #5a1e45; margin-bottom: 32px; font-weight: 500;">Tarjetas con diferentes estilos y contenido</p>
+
+  <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 24px; margin-top: 20px;">
+    <!-- Basic Card -->
+    <mat-card style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white;">
+      <mat-card-header>
+        <mat-icon mat-card-avatar style="background: rgba(255,255,255,0.2); color: white;">info</mat-icon>
+        <mat-card-title style="color: white;">Card Principal</mat-card-title>
+        <mat-card-subtitle style="color: rgba(255,255,255,0.85);">Información básica</mat-card-subtitle>
+      </mat-card-header>
+      <mat-card-content>
+        <p>Esta es una tarjeta con degradado de color. Las tarjetas son perfectas para mostrar información relacionada.</p>
+      </mat-card-content>
+      <mat-card-actions>
+        <button mat-button style="color: white;">ME GUSTA</button>
+        <button mat-button style="color: white;">COMPARTIR</button>
+      </mat-card-actions>
+    </mat-card>
+
+    <!-- Card with Image -->
+    <mat-card>
+      <img mat-card-image src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=400&h=200&fit=crop" alt="Technology">
+      <mat-card-content>
+        <mat-card-title style="color: #2d3748;">Tarjeta con Imagen</mat-card-title>
+        <p style="color: #2d3748;">Tarjeta con una imagen en la parte superior</p>
+      </mat-card-content>
+      <mat-card-actions>
+        <button mat-button color="primary">VER MÁS</button>
+        <button mat-button color="accent">DESCARGAR</button>
+      </mat-card-actions>
+    </mat-card>
+
+    <!-- Success Card -->
+    <mat-card appearance="raised" style="border-top: 4px solid #48bb78;">
+      <mat-card-header>
+        <mat-icon mat-card-avatar style="background: #48bb78; color: white;">check_circle</mat-icon>
+        <mat-card-title style="color: #2d3748;">Tarjeta de Éxito</mat-card-title>
+        <mat-card-subtitle style="color: #2d3748;">Todo está bien</mat-card-subtitle>
+      </mat-card-header>
+      <mat-card-content>
+        <p style="color: #4a5568;">Esta tarjeta indica un estado exitoso con un borde verde en la parte superior.</p>
+      </mat-card-content>
+      <mat-card-actions align="end">
+        <button mat-raised-button style="background-color: #48bb78; color: white;">CONTINUAR</button>
+      </mat-card-actions>
+    </mat-card>
+
+    <!-- Warning Card -->
+    <mat-card appearance="outlined" style="border: 2px solid #ed8936; background: #fffaf0;">
+      <mat-card-header>
+        <mat-icon mat-card-avatar style="background: #ed8936; color: white;">warning</mat-icon>
+        <mat-card-title style="color: #2d3748;">Tarjeta de Advertencia</mat-card-title>
+        <mat-card-subtitle style="color: #c05621;">Requiere atención</mat-card-subtitle>
+      </mat-card-header>
+      <mat-card-content>
+        <p style="color: #744210;">Esta tarjeta tiene un borde y fondo naranja para indicar una advertencia.</p>
+      </mat-card-content>
+    </mat-card>
+
+    <!-- Info Card -->
+    <mat-card appearance="raised" style="background: linear-gradient(135deg, #4299e1 0%, #667eea 100%); color: white;">
+      <mat-card-header>
+        <mat-icon mat-card-avatar style="background: rgba(255,255,255,0.2); color: white;">lightbulb</mat-icon>
+        <mat-card-title style="color: white;">Tarjeta de Información</mat-card-title>
+        <mat-card-subtitle style="color: rgba(255,255,255,0.85);">Dato importante</mat-card-subtitle>
+      </mat-card-header>
+      <mat-card-content>
+        <p>Las tarjetas pueden tener diferentes colores para diferentes propósitos.</p>
+      </mat-card-content>
+      <mat-card-actions>
+        <button mat-button style="color: white;">APRENDER MÁS</button>
+      </mat-card-actions>
+    </mat-card>
+
+    <!-- Error Card -->
+    <mat-card appearance="outlined" style="border: 2px solid #f56565; background: #fff5f5;">
+      <mat-card-header>
+        <mat-icon mat-card-avatar style="background: #f56565; color: white;">error</mat-icon>
+        <mat-card-title style="color: #2d3748;">Tarjeta de Error</mat-card-title>
+        <mat-card-subtitle style="color: #c53030;">Algo salió mal</mat-card-subtitle>
+      </mat-card-header>
+      <mat-card-content>
+        <p style="color: #742a2a;">Esta tarjeta indica un error o problema que necesita ser resuelto.</p>
+      </mat-card-content>
+      <mat-card-actions align="end">
+        <button mat-stroked-button color="warn">REINTENTAR</button>
+      </mat-card-actions>
+    </mat-card>
+  </div>
+</div>

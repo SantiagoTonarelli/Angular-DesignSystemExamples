@@ -1,0 +1,138 @@
+<div class="container my-5">
+  <h2 class="mb-4">Bootstrap Modals & Alerts Demo</h2>
+
+  <!-- Alerts -->
+  <div class="mb-5">
+    <h4>Alerts</h4>
+    <div class="alert alert-primary" role="alert">
+      A simple primary alert—check it out!
+    </div>
+    <div class="alert alert-success" role="alert">
+      A simple success alert—check it out!
+    </div>
+    <div class="alert alert-warning" role="alert">
+      A simple warning alert—check it out!
+    </div>
+    <div class="alert alert-danger" role="alert">
+      A simple danger alert—check it out!
+    </div>
+    
+    <div class="alert alert-info alert-dismissible fade show" role="alert">
+      <strong>Dismissible alert!</strong> You can close this alert.
+      <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+  </div>
+
+  <!-- Modal Buttons -->
+  <div class="mb-5">
+    <h4>Modals</h4>
+    <button type="button" class="btn btn-primary me-2" data-bs-toggle="modal" data-bs-target="#exampleModal">
+      Launch Demo Modal
+    </button>
+    <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#largeModal">
+      Large Modal
+    </button>
+  </div>
+
+  <!-- Badges -->
+  <div class="mb-5">
+    <h4>Badges</h4>
+    <h5>Example heading <span class="badge bg-secondary">New</span></h5>
+    <div class="mb-3">
+      <button type="button" class="btn btn-primary">
+        Notifications <span class="badge text-bg-secondary">4</span>
+      </button>
+    </div>
+    <span class="badge text-bg-primary me-1">Primary</span>
+    <span class="badge text-bg-success me-1">Success</span>
+    <span class="badge text-bg-danger me-1">Danger</span>
+    <span class="badge text-bg-warning me-1">Warning</span>
+    <span class="badge text-bg-info me-1">Info</span>
+  </div>
+
+  <!-- Progress Bars -->
+  <div class="mb-5">
+    <h4>Progress Bars</h4>
+    <div class="progress mb-3">
+      <div class="progress-bar" style="width: 25%">25%</div>
+    </div>
+    <div class="progress mb-3">
+      <div class="progress-bar bg-success" style="width: 50%">50%</div>
+    </div>
+    <div class="progress mb-3">
+      <div class="progress-bar bg-warning" style="width: 75%">75%</div>
+    </div>
+    <div class="progress">
+      <div class="progress-bar progress-bar-striped progress-bar-animated" style="width: 100%">100%</div>
+    </div>
+  </div>
+
+  <!-- Spinners -->
+  <div class="mb-5">
+    <h4>Spinners</h4>
+    <div class="spinner-border text-primary me-2" role="status">
+      <span class="visually-hidden">Loading...</span>
+    </div>
+    <div class="spinner-border text-success me-2" role="status">
+      <span class="visually-hidden">Loading...</span>
+    </div>
+    <div class="spinner-grow text-danger me-2" role="status">
+      <span class="visually-hidden">Loading...</span>
+    </div>
+    <div class="spinner-grow text-warning" role="status">
+      <span class="visually-hidden">Loading...</span>
+    </div>
+  </div>
+
+  <!-- Toasts -->
+  <div class="mb-5">
+    <h4>Toasts</h4>
+    <div class="toast show" role="alert">
+      <div class="toast-header">
+        <strong class="me-auto">Bootstrap</strong>
+        <small>11 mins ago</small>
+        <button type="button" class="btn-close" data-bs-dismiss="toast"></button>
+      </div>
+      <div class="toast-body">
+        Hello, world! This is a toast message.
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Example Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="exampleModalLabel">Modal Title</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        This is a demo modal. You can put any content here.
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Save changes</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Large Modal -->
+<div class="modal fade" id="largeModal" tabindex="-1" aria-labelledby="largeModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="largeModalLabel">Large Modal</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        This is a large modal with more space for content.
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>

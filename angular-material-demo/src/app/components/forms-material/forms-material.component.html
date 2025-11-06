@@ -1,0 +1,161 @@
+<div style="background: linear-gradient(135deg, #e6fff9 0%, #fffacd 100%); border-radius: 16px; box-shadow: 0 8px 16px rgba(72, 187, 120, 0.3); padding: 40px; margin-bottom: 30px; border: 2px solid #48bb78;">
+  <h2 style="color: #2d7a52; margin-bottom: 8px; display: flex; align-items: center; gap: 12px;">
+    <span style="font-size: 2rem;">📝</span>
+    Material Forms Demo
+  </h2>
+  <p style="color: #2d5a3d; margin-bottom: 32px; font-weight: 500;">Formularios interactivos con validación y estilos Material</p>
+
+  <!-- Input Fields -->
+  <section style="margin-bottom: 40px;">
+    <h4 style="color: #2d3748; background: linear-gradient(90deg, #48bb78 0%, transparent 100%); padding: 12px; border-radius: 8px; margin-bottom: 20px; font-weight: 600;">Input Fields</h4>
+    <div style="display: flex; flex-direction: column; gap: 20px; margin-top: 16px; max-width: 500px;">
+      <mat-form-field appearance="fill" style="width: 100%;">
+        <mat-label>Fill appearance</mat-label>
+        <input matInput>
+      </mat-form-field>
+
+      <mat-form-field appearance="outline" style="width: 100%;" color="primary">
+        <mat-label>Outline appearance</mat-label>
+        <input matInput>
+      </mat-form-field>
+
+      <mat-form-field appearance="outline" style="width: 100%;" color="accent">
+        <mat-label>Enter your email</mat-label>
+        <input matInput>
+        <mat-hint>We'll never share your email</mat-hint>
+      </mat-form-field>
+
+      <mat-form-field appearance="outline" style="width: 100%;">
+        <mat-label>Password</mat-label>
+        <input matInput type="password">
+      </mat-form-field>
+
+      <mat-form-field appearance="outline" style="width: 100%;">
+        <mat-label>Enter your message</mat-label>
+        <textarea matInput rows="4"></textarea>
+      </mat-form-field>
+    </div>
+  </section>
+
+  <!-- Select Dropdown -->
+  <section style="margin-bottom: 40px;">
+    <h4 style="color: #2d3748; background: linear-gradient(90deg, #667eea 0%, transparent 100%); padding: 12px; border-radius: 8px; margin-bottom: 20px; font-weight: 600;">Select Dropdown</h4>
+    <div style="display: flex; flex-direction: column; gap: 20px; margin-top: 16px; max-width: 500px;">
+      <mat-form-field appearance="fill" style="width: 100%;">
+        <mat-label>Favorite food</mat-label>
+        <mat-select [(value)]="selectedValue">
+          @for (food of foods; track food.value) {
+            <mat-option [value]="food.value">{{food.viewValue}}</mat-option>
+          }
+        </mat-select>
+      </mat-form-field>
+
+      <mat-form-field appearance="outline" style="width: 100%;" color="accent">
+        <mat-label>Multiple selection</mat-label>
+        <mat-select multiple>
+          @for (food of foods; track food.value) {
+            <mat-option [value]="food.value">{{food.viewValue}}</mat-option>
+          }
+        </mat-select>
+      </mat-form-field>
+    </div>
+  </section>
+
+  <!-- Checkboxes -->
+  <section style="margin-bottom: 40px;">
+    <h4 style="color: #2d3748; background: linear-gradient(90deg, #ed8936 0%, transparent 100%); padding: 12px; border-radius: 8px; margin-bottom: 20px; font-weight: 600;">Checkboxes</h4>
+    <div style="display: flex; flex-wrap: wrap; gap: 20px; margin-top: 16px;">
+      <mat-checkbox color="primary">Check me!</mat-checkbox>
+      <mat-checkbox checked color="primary">Checked</mat-checkbox>
+      <mat-checkbox disabled>Disabled</mat-checkbox>
+      <mat-checkbox color="primary">Primary color</mat-checkbox>
+      <mat-checkbox color="accent">Accent color</mat-checkbox>
+      <mat-checkbox color="warn">Warn color</mat-checkbox>
+    </div>
+  </section>
+
+  <!-- Radio Buttons -->
+  <section style="margin-bottom: 40px;">
+    <h4 style="color: #2d3748; background: linear-gradient(90deg, #9f7aea 0%, transparent 100%); padding: 12px; border-radius: 8px; margin-bottom: 20px; font-weight: 600;">Radio Buttons</h4>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px;">
+      <div>
+        <h5 style="margin-bottom: 12px; color: #2d3748; font-weight: 600;">Basic options:</h5>
+        <mat-radio-group style="display: flex; flex-direction: column; gap: 12px;">
+          <mat-radio-button value="1" color="primary">Option 1</mat-radio-button>
+          <mat-radio-button value="2" color="primary">Option 2</mat-radio-button>
+          <mat-radio-button value="3" color="primary">Option 3</mat-radio-button>
+          <mat-radio-button value="4" disabled>Disabled option</mat-radio-button>
+        </mat-radio-group>
+      </div>
+
+      <div>
+        <h5 style="margin-bottom: 12px; color: #2d3748; font-weight: 600;">Different colors:</h5>
+        <mat-radio-group style="display: flex; flex-direction: column; gap: 12px;">
+          <mat-radio-button value="a" color="primary">Primary</mat-radio-button>
+          <mat-radio-button value="b" color="accent">Accent</mat-radio-button>
+          <mat-radio-button value="c" color="warn">Warn</mat-radio-button>
+        </mat-radio-group>
+      </div>
+    </div>
+  </section>
+
+  <!-- Slide Toggle -->
+  <section style="margin-bottom: 40px;">
+    <h4 style="color: #2d3748; background: linear-gradient(90deg, #38b2ac 0%, transparent 100%); padding: 12px; border-radius: 8px; margin-bottom: 20px; font-weight: 600;">Slide Toggle</h4>
+    <div style="display: flex; flex-wrap: wrap; gap: 20px; margin-top: 16px;">
+      <mat-slide-toggle color="primary">Slide me!</mat-slide-toggle>
+      <mat-slide-toggle [(ngModel)]="checked" color="primary">Checked: {{checked}}</mat-slide-toggle>
+      <mat-slide-toggle disabled>Disabled</mat-slide-toggle>
+      <mat-slide-toggle color="primary">Primary color</mat-slide-toggle>
+      <mat-slide-toggle color="accent">Accent color</mat-slide-toggle>
+      <mat-slide-toggle color="warn">Warn color</mat-slide-toggle>
+    </div>
+  </section>
+
+  <!-- Slider -->
+  <section style="margin-bottom: 40px;">
+    <h4 style="color: #2d3748; background: linear-gradient(90deg, #f56565 0%, transparent 100%); padding: 12px; border-radius: 8px; margin-bottom: 20px; font-weight: 600;">Slider</h4>
+    <div style="display: flex; flex-direction: column; gap: 30px; margin-top: 16px; max-width: 500px;">
+      <div>
+        <p style="color: #2d3748; margin-bottom: 8px; font-size: 0.95rem; font-weight: 500;">Primary slider (step: 1)</p>
+        <mat-slider min="0" max="100" step="1" color="primary" style="width: 100%;">
+          <input matSliderThumb>
+        </mat-slider>
+      </div>
+
+      <div>
+        <p style="color: #2d3748; margin-bottom: 8px; font-size: 0.95rem; font-weight: 500;">Accent slider (step: 5)</p>
+        <mat-slider min="0" max="100" step="5" color="accent" style="width: 100%;">
+          <input matSliderThumb>
+        </mat-slider>
+      </div>
+
+      <div>
+        <p style="color: #2d3748; margin-bottom: 8px; font-size: 0.95rem; font-weight: 500;">Disabled slider</p>
+        <mat-slider min="0" max="100" step="10" disabled style="width: 100%;">
+          <input matSliderThumb>
+        </mat-slider>
+      </div>
+    </div>
+  </section>
+
+  <!-- Date Picker -->
+  <section style="margin-bottom: 20px;">
+    <h4 style="color: #2d3748; background: linear-gradient(90deg, #4299e1 0%, transparent 100%); padding: 12px; border-radius: 8px; margin-bottom: 20px; font-weight: 600;">Date Picker</h4>
+    <div style="display: flex; flex-direction: column; gap: 20px; margin-top: 16px; max-width: 500px;">
+      <mat-form-field appearance="fill" style="width: 100%;">
+        <mat-label>Choose a date</mat-label>
+        <input matInput [matDatepicker]="picker">
+        <mat-datepicker-toggle matIconSuffix [for]="picker"></mat-datepicker-toggle>
+        <mat-datepicker #picker></mat-datepicker>
+      </mat-form-field>
+
+      <mat-form-field appearance="outline" style="width: 100%;" color="accent">
+        <mat-label>Choose a date (outline)</mat-label>
+        <input matInput [matDatepicker]="picker2">
+        <mat-datepicker-toggle matIconSuffix [for]="picker2"></mat-datepicker-toggle>
+        <mat-datepicker #picker2></mat-datepicker>
+      </mat-form-field>
+    </div>
+  </section>
+</div>

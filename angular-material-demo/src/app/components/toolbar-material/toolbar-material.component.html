@@ -1,0 +1,134 @@
+<!-- Main Navigation Toolbar -->
+<mat-toolbar style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+  <button mat-icon-button style="color: white;" (click)="onMenuClick()">
+    <mat-icon>menu</mat-icon>
+  </button>
+  <span style="font-size: 1.3rem; font-weight: 600; margin-left: 8px;">Angular Material Demo</span>
+  <span style="flex: 1 1 auto;"></span>
+  <button mat-icon-button style="color: white;" matTooltip="Buscar">
+    <mat-icon>search</mat-icon>
+  </button>
+  <button mat-icon-button style="color: white;" matTooltip="Notificaciones" matBadge="3" matBadgeColor="warn">
+    <mat-icon>notifications</mat-icon>
+  </button>
+  <button mat-icon-button style="color: white;" matTooltip="Perfil">
+    <mat-icon>account_circle</mat-icon>
+  </button>
+</mat-toolbar>
+
+<div id="toolbar" style="background: linear-gradient(135deg, #e6f9ff 0%, #e6f2ff 100%); border-radius: 16px; box-shadow: 0 8px 16px rgba(66, 153, 225, 0.3); padding: 40px; margin: 20px; margin-bottom: 30px; border: 2px solid #4299e1;">
+  <h2 style="color: #2c5282; margin-bottom: 8px; display: flex; align-items: center; gap: 12px;">
+    <span style="font-size: 2rem;">📱</span>
+    Material Toolbar Examples
+  </h2>
+  <p style="color: #2d3748; margin-bottom: 32px; font-weight: 500;">Diferentes estilos de barras de navegación</p>
+
+  <!-- Basic Toolbar -->
+  <section style="margin-bottom: 30px;">
+    <h4 style="color: #2d3748; margin-bottom: 12px; font-weight: 600;">Basic Toolbar</h4>
+    <mat-toolbar style="border-radius: 8px;">
+      <span>Basic Toolbar</span>
+    </mat-toolbar>
+  </section>
+
+  <!-- Primary Toolbar -->
+  <section style="margin-bottom: 30px;">
+    <h4 style="color: #2d3748; margin-bottom: 12px; font-weight: 600;">Primary Toolbar con iconos</h4>
+    <mat-toolbar color="primary" style="border-radius: 8px;">
+      <button mat-icon-button>
+        <mat-icon>menu</mat-icon>
+      </button>
+      <span style="font-weight: 500;">Mi Aplicación</span>
+      <span style="flex: 1 1 auto;"></span>
+      <button mat-icon-button matTooltip="Favoritos">
+        <mat-icon>favorite</mat-icon>
+      </button>
+      <button mat-icon-button matTooltip="Compartir">
+        <mat-icon>share</mat-icon>
+      </button>
+    </mat-toolbar>
+  </section>
+
+  <!-- Accent Toolbar -->
+  <section style="margin-bottom: 30px;">
+    <h4 style="color: #2d3748; margin-bottom: 12px; font-weight: 600;">Accent Toolbar</h4>
+    <mat-toolbar color="accent" style="border-radius: 8px;">
+      <mat-icon style="margin-right: 12px;">store</mat-icon>
+      <span style="font-weight: 500;">Tienda Online</span>
+      <span style="flex: 1 1 auto;"></span>
+      <button mat-icon-button matTooltip="Carrito" matBadge="5" matBadgeColor="warn">
+        <mat-icon>shopping_cart</mat-icon>
+      </button>
+      <button mat-icon-button matTooltip="Configuración">
+        <mat-icon>settings</mat-icon>
+      </button>
+    </mat-toolbar>
+  </section>
+
+  <!-- Warn Toolbar -->
+  <section style="margin-bottom: 30px;">
+    <h4 style="color: #2d3748; margin-bottom: 12px; font-weight: 600;">Warning Toolbar</h4>
+    <mat-toolbar color="warn" style="border-radius: 8px;">
+      <button mat-icon-button>
+        <mat-icon>warning</mat-icon>
+      </button>
+      <span style="font-weight: 500;">⚠️ Alerta de Sistema</span>
+      <span style="flex: 1 1 auto;"></span>
+      <button mat-button style="color: white;">VER DETALLES</button>
+    </mat-toolbar>
+  </section>
+
+  <!-- Gradient Toolbar -->
+  <section style="margin-bottom: 30px;">
+    <h4 style="color: #2d3748; margin-bottom: 12px; font-weight: 600;">Toolbar con gradiente personalizado</h4>
+    <mat-toolbar style="background: linear-gradient(135deg, #48bb78 0%, #38b2ac 100%); color: white; border-radius: 8px;">
+      <mat-icon style="margin-right: 12px;">dashboard</mat-icon>
+      <span style="font-weight: 500;">Dashboard Analytics</span>
+      <span style="flex: 1 1 auto;"></span>
+      <button mat-icon-button style="color: white;">
+        <mat-icon>download</mat-icon>
+      </button>
+      <button mat-icon-button style="color: white;">
+        <mat-icon>print</mat-icon>
+      </button>
+    </mat-toolbar>
+  </section>
+
+  <!-- Multi-row Toolbar -->
+  <section style="margin-bottom: 20px;">
+    <h4 style="color: #2d3748; margin-bottom: 12px; font-weight: 600;">Multi-row Toolbar (Múltiples filas)</h4>
+    <mat-toolbar color="primary" style="border-radius: 8px;">
+      <mat-toolbar-row>
+        <button mat-icon-button>
+          <mat-icon>menu</mat-icon>
+        </button>
+        <span style="font-weight: 500;">Panel de Administración</span>
+        <span style="flex: 1 1 auto;"></span>
+        <button mat-icon-button matTooltip="Ayuda">
+          <mat-icon>help</mat-icon>
+        </button>
+        <button mat-icon-button matTooltip="Usuario">
+          <mat-icon>account_circle</mat-icon>
+        </button>
+      </mat-toolbar-row>
+      <mat-toolbar-row style="font-size: 0.9rem; opacity: 0.95;">
+        <button mat-button style="color: white;">
+          <mat-icon>home</mat-icon>
+          Inicio
+        </button>
+        <button mat-button style="color: white;">
+          <mat-icon>people</mat-icon>
+          Usuarios
+        </button>
+        <button mat-button style="color: white;">
+          <mat-icon>assessment</mat-icon>
+          Reportes
+        </button>
+        <button mat-button style="color: white;">
+          <mat-icon>settings</mat-icon>
+          Configuración
+        </button>
+      </mat-toolbar-row>
+    </mat-toolbar>
+  </section>
+</div>

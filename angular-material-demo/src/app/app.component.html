@@ -1,0 +1,108 @@
+<mat-toolbar style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+  <button mat-icon-button style="color: white;" (click)="drawerOpened = !drawerOpened">
+    <mat-icon>menu</mat-icon>
+  </button>
+  <span style="font-size: 1.3rem; font-weight: 600; margin-left: 8px;">Angular Material Demo</span>
+  <span style="flex: 1 1 auto;"></span>
+  <button mat-icon-button style="color: white;" matTooltip="Buscar">
+    <mat-icon>search</mat-icon>
+  </button>
+  <button mat-icon-button style="color: white;" matTooltip="Notificaciones" matBadge="3" matBadgeColor="warn">
+    <mat-icon>notifications</mat-icon>
+  </button>
+  <button mat-icon-button style="color: white;" matTooltip="Perfil">
+    <mat-icon>account_circle</mat-icon>
+  </button>
+</mat-toolbar>
+
+<mat-drawer-container style="height: calc(100vh - 64px);">
+  <mat-drawer #drawer mode="side" [opened]="drawerOpened" style="width: 280px; background: linear-gradient(180deg, #667eea 0%, #764ba2 100%); color: white;">
+    <div style="padding: 24px 16px;">
+      <h3 style="margin: 0 0 24px 0; display: flex; align-items: center; gap: 8px; font-size: 1.1rem;">
+        <mat-icon>menu_book</mat-icon>
+        Navegación
+      </h3>
+      <mat-nav-list>
+        <a mat-list-item href="#buttons" style="color: white; border-radius: 8px; margin-bottom: 8px;" (click)="drawer.toggle()">
+          <mat-icon matListItemIcon style="color: white;">smart_button</mat-icon>
+          <span matListItemTitle>Botones</span>
+        </a>
+        <a mat-list-item href="#forms" style="color: white; border-radius: 8px; margin-bottom: 8px;" (click)="drawer.toggle()">
+          <mat-icon matListItemIcon style="color: white;">edit_note</mat-icon>
+          <span matListItemTitle>Formularios</span>
+        </a>
+        <a mat-list-item href="#cards" style="color: white; border-radius: 8px; margin-bottom: 8px;" (click)="drawer.toggle()">
+          <mat-icon matListItemIcon style="color: white;">view_agenda</mat-icon>
+          <span matListItemTitle>Cards</span>
+        </a>
+        <a mat-list-item href="#dialogs" style="color: white; border-radius: 8px; margin-bottom: 8px;" (click)="drawer.toggle()">
+          <mat-icon matListItemIcon style="color: white;">notifications</mat-icon>
+          <span matListItemTitle>Notificaciones</span>
+        </a>
+        <a mat-list-item href="#toolbar" style="color: white; border-radius: 8px; margin-bottom: 8px;" (click)="drawer.toggle()">
+          <mat-icon matListItemIcon style="color: white;">web</mat-icon>
+          <span matListItemTitle>Toolbar</span>
+        </a>
+      </mat-nav-list>
+
+      <div style="margin-top: 40px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.2);">
+        <h4 style="margin: 0 0 16px 0; font-size: 0.9rem; opacity: 0.9;">Recursos</h4>
+        <mat-nav-list>
+          <a mat-list-item href="https://material.angular.io" target="_blank" style="color: white; border-radius: 8px; margin-bottom: 8px;">
+            <mat-icon matListItemIcon style="color: white;">link</mat-icon>
+            <span matListItemTitle>Documentación</span>
+          </a>
+          <a mat-list-item href="https://github.com/angular/components" target="_blank" style="color: white; border-radius: 8px;">
+            <mat-icon matListItemIcon style="color: white;">code</mat-icon>
+            <span matListItemTitle>GitHub</span>
+          </a>
+        </mat-nav-list>
+      </div>
+    </div>
+  </mat-drawer>
+
+  <mat-drawer-content>
+    <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 60px 20px; margin-bottom: 40px;">
+      <h1 style="text-align: center; margin-bottom: 16px; color: white; font-size: 3rem; font-weight: 700; text-shadow: 2px 2px 4px rgba(0,0,0,0.2);">
+        Angular 19 + Material UI
+      </h1>
+      <p style="text-align: center; color: rgba(255,255,255,0.95); font-size: 1.2rem; max-width: 600px; margin: 0 auto;">
+        Ejemplos de componentes Material UI integrados en Angular 19
+      </p>
+    </div>
+
+    <div style="padding: 20px; max-width: 1200px; margin: 0 auto; background: linear-gradient(180deg, #e6f2ff 0%, #f0e6ff 100%);">
+
+      <div id="buttons">
+        <app-buttons-material></app-buttons-material>
+      </div>
+      <div style="margin: 40px 0;"></div>
+      
+      <div id="forms">
+        <app-forms-material></app-forms-material>
+      </div>
+      <div style="margin: 40px 0;"></div>
+      
+      <div id="cards">
+        <app-cards-material></app-cards-material>
+      </div>
+      <div style="margin: 40px 0;"></div>
+      
+      <div id="dialogs">
+        <app-dialogs-material></app-dialogs-material>
+      </div>
+      <div style="margin: 40px 0;"></div>
+
+      <div id="toolbar-examples">
+        <app-toolbar-material></app-toolbar-material>
+      </div>
+    </div>
+
+    <footer style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-align: center; padding: 30px 20px; margin-top: 60px; box-shadow: 0 -4px 6px rgba(0,0,0,0.1);">
+      <p style="margin: 0; font-size: 1.1rem; font-weight: 500;">🚀 Angular 19 + Material UI Demo</p>
+      <p style="margin: 8px 0 0 0; opacity: 0.9; font-size: 0.9rem;">Componentes modernos y responsivos</p>
+    </footer>
+
+    <router-outlet />
+  </mat-drawer-content>
+</mat-drawer-container>
